@@ -4023,6 +4023,29 @@
       "id": "boringmarketer/boring-marketing-skills/README.md",
       "license_scope": "repository metadata only; file-specific terms may differ",
       "related_sources": []
+    },
+    {
+      "id": "reading/piotr-sarna-cynthia-dunlop-writing-for-developers",
+      "title": "Piotr Sarna and Cynthia Dunlop: Writing for Developers: Blogs That Get Read",
+      "url": "https://github.com/scynthiadunlop/WritingForDevelopersBook",
+      "repo": "scynthiadunlop/WritingForDevelopersBook",
+      "path": "README.md",
+      "category": "Books on writing",
+      "description": "Paid book on writing engineering blog posts, covering topic selection, planning, drafting, revision, common post patterns and generative AI use, with a public companion repository of referenced links, excerpts and errata. Companion repository README inspected; full book not reviewed.",
+      "author": "Piotr Sarna and Cynthia Dunlop",
+      "source_url": "https://github.com/scynthiadunlop/WritingForDevelopersBook/blob/3f5015023400ea17228cc18b65de36650b463a25/README.md",
+      "source_revision": "3f5015023400ea17228cc18b65de36650b463a25",
+      "license_spdx": null,
+      "license_basis": "No license file recorded in repository; inspect source terms before reuse",
+      "license_scope": "Linked material remains subject to its own copyright and license terms",
+      "archived": false,
+      "source_sha256": "b3b6cb5da6db7ae4af50a327ff59129f287d63a36ab97f003c4429bd2586cc22",
+      "checked_at": "2026-12-11",
+      "inspection": "documentation-inspected",
+      "kind": "book",
+      "access": "paid",
+      "related_sources": [],
+      "inspection_scope": "Public companion repository README only; not a full-text review"
     }
   ]
 }

@@ -4,7 +4,7 @@ Skills, prompts, tools and references for writing: anti-slop editing, copywritin
 
 UI inspiration, component libraries and design skills are collected separately in the [UI design companion](ui/README.md).
 
-191 resources. Alphabetical within each category. No rankings or recommendations.
+192 resources. Alphabetical within each category. No rankings or recommendations.
 
 The collection comes first. The next stage is an amalgamation of the collected methods, with attribution and conflicting rules kept visible. Sources remain separate here so that work can be traced back to their authors.
 
@@ -232,6 +232,7 @@ The collection comes first. The next stage is an amalgamation of the collected m
 - [David Ogilvy: Ogilvy on Advertising](https://www.penguinrandomhouse.com/books/124131/ogilvy-on-advertising-by-david-ogilvy/9780804170055/) - Paid advertising book covering effective advertising, copy, campaigns and the agency business. Publisher description inspected; full book not reviewed.
 - [Gary Provost: 100 Ways to Improve Your Writing](https://www.penguinrandomhouse.com/books/602155/100-ways-to-improve-your-writing-updated-by-gary-provost/) - Paid practical writing guide with examples on grammar, punctuation, topic sentences, titles and writing obstacles. Publisher description inspected; full book not reviewed.
 - [Joseph Sugarman: The Adweek Copywriting Handbook](https://www.wiley.com/en-us/shop/general-introductory-business-management/the-adweek-copywriting-handbook-the-ultimate-guide-to-writing-powerful-advertising-and-marketing-copy-from-one-of-america%27s-top-copywriters-p-9781118428795) - Paid advertising and marketing-copy handbook, with publisher-provided contents and an excerpt. Publisher description inspected; full book not reviewed.
+- [Piotr Sarna and Cynthia Dunlop: Writing for Developers: Blogs That Get Read](https://github.com/scynthiadunlop/WritingForDevelopersBook) - Paid book on writing engineering blog posts, covering topic selection, planning, drafting, revision, common post patterns and generative AI use, with a public companion repository of referenced links, excerpts and errata. Companion repository README inspected; full book not reviewed.
 - [Roy Peter Clark: Writing Tools](https://www.hachettebookgroup.com/titles/roy-peter-clark/writing-tools/9780316028400/) - Paid collection of writing strategies illustrated with journalism and literature, covering sentence craft, story structure and habits. Publisher description inspected; full book not reviewed.
 - [Stephen King: On Writing](https://stephenking.com/works/nonfiction/on-writing-a-memoir-of-the-craft.html) - Paid memoir and writing-craft book combining the author's development with tools and habits of writing. Author description inspected; full book not reviewed.
 - [Steven Pinker: The Sense of Style](https://www.penguin.co.uk/books/183573/the-sense-of-style-by-pinker-steven/9780241957714) - Paid style and usage guide approaching clarity and coherence through linguistics and cognitive science. Publisher description inspected; full book not reviewed.
